@@ -227,13 +227,6 @@ IslandDesk перематывает через Windows, и плеер сам р�
       <sub><a href="https://nikolinioff.github.io/SpotDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/SpotDesk">GitHub</a></sub>
     </td>
   </tr>
-  <tr>
-    <td width="96" align="center"><a href="https://nikolinioff.github.io/CleanDesk/"><img src="docs/assets/apps/cleandesk.png" alt="CleanDesk" width="72"></a></td>
-    <td>
-      <b><a href="https://nikolinioff.github.io/CleanDesk/">CleanDesk</a></b> — порядок в «Загрузках», очистка диска и обслуживание Windows: раскладывает старые файлы по папкам, находит временные файлы и кэш — с предпросмотром и отменой.<br>
-      <sub><a href="https://nikolinioff.github.io/CleanDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/CleanDesk">GitHub</a></sub>
-    </td>
-  </tr>
   <!-- Новая программа: скопируйте строку <tr>…</tr> выше и поменяйте значок, название, описание и ссылки. -->
 </table>
 
